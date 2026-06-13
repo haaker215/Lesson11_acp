@@ -1,0 +1,9 @@
+body {
+    background-color: rgb(255, 145, 0);
+    border: 2px solid rgb(220, 29, 29);
+    padding: 30px;
+    margin: 22px;
+    font-family: monospace, Helvetica, sans-serif;
+}
+
+
